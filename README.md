@@ -13,7 +13,7 @@
 
 ### About Me
 
-I'm a Computer Science student at UT Dallas and work on Special Projects at **Provision Capital**, a US-based Shariah-compliant private equity firm focused on real estate investment. I build automation tools, data-driven web apps, and AI-powered systems — usually with React, Node, Python, and whatever gets the job done.
+Analyst at **Provision Capital**, a US-based Shariah-compliant private equity firm focused on real estate investment. I build automation tools, data-driven web apps, and AI-powered systems
 
 ---
 
@@ -26,15 +26,3 @@ I'm a Computer Science student at UT Dallas and work on Special Projects at **Pr
 ### Tech Stack
 
 `React` `Node.js` `Express` `Python` `Playwright` `MongoDB` `Supabase` `Auth0` `Socket.io` `AG Grid` `OpenCV`
-
----
-
-### Current Coursework — Spring 2026
-
-| Course | Topic |
-|--------|-------|
-| CS 4384 | Automata Theory |
-| CS 4349 | Advanced Algorithm Design & Analysis |
-| CS 4365 | Artificial Intelligence |
-| CS 4391 | Computer Vision |
-
